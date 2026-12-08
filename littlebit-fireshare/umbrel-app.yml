@@ -31,7 +31,7 @@ environment:
     note: How often Fireshare checks the video library for new or removed files, in minutes. Set to 0 to disable automatic scans and scan manually from the admin panel.
 category: media
 name: Fireshare
-version: "v1.9.0"
+version: "v1.9.8"
 tagline: Self-host your videos and share them with unique links
 description: >-
   Fireshare is a self-hosted media library for sharing game clips and other videos through unique links.
