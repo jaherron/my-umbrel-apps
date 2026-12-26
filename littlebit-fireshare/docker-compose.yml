@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   fireshare:
-    image: shaneisrael/fireshare:1.10.1-lite@sha256:74b67fa96495502c7ba773d7a72545e383fe593914c81252f0812c4bcb3e8450
+    image: shaneisrael/fireshare:2.0.1-lite@sha256:369eade5d8d273c78a2163c4743e4410be797bee03e04a8394515097a13300fb
     restart: on-failure
     stop_grace_period: 30s
     environment:
